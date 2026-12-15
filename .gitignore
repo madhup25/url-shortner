@@ -102,3 +102,36 @@ dist
 
 # TernJS port file
 .tern-port
+
+.next/
+
+out/
+
+dist/
+
+build/
+
+__pycache__/
+
+*.pyc
+
+.venv/
+
+venv/
+
+env/
+
+myenv/
+
+.DS_Store
+
+.env.local
+
+.env.*.local
+
+credentials.json
+
+token.json
+
+*oauth*keys*.json
+
